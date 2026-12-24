@@ -11,6 +11,10 @@ Nowoczesna strona internetowa do przeglądania i oglądania filmów, seriali ora
 >
 > Najnowsze pliki APK znajdziesz w sekcji wydań forka: **[Releases](https://github.com/neronreal/PureVideo-Continued/releases/latest)**.
 
+> **Tymczasowa informacja o `/test`**
+>
+> Podstrona `/test` celowo podcisza dźwięk (skala `0–100%` na suwaku odpowiada `0–60%` głośności jak na głównej stronie), ponieważ jest mi to teraz potrzebne. Za jakiś czas ta podstrona i skalowanie zostaną usunięte. Dotyczy to wbudowanego odtwarzacza `<video>` (źródła HLS, np. Vidneo) — zewnętrzne ramki `<iframe>` nie pozwalają przeglądarce zmieniać głośności z poziomu strony.
+
 ---
 
 ## ✨ Funkcje strony (w tym funkcje przeniesione z forka `PureVideo-Continued`)
