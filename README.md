@@ -40,11 +40,11 @@ Pomysły na statusy oglądania, zarządzanie historią, kopie zapasowe oraz ulep
 
 ## 👨‍💻 Twórcy projektu
 
-| Twórca | Rola | Linki |
+| Twórca | Rola i opis | Linki |
 | :--- | :--- | :--- |
-| <img src="https://avatars.githubusercontent.com/u/355560735?v=4" width="40" style="border-radius:50%" /> **neronreal** | **Autor forka `PureVideo-Continued` (Android / Android TV)** — aktywnie rozwija aplikację mobilną i TV | [GitHub](https://github.com/neronreal/PureVideo-Continued) · [Codefloe](https://codefloe.com/neronreal) |
-| <img src="https://avatars.githubusercontent.com/u/206862426?v=4" width="40" style="border-radius:50%" /> **xxXigmatXxx** | **Utrzymanie strony internetowej** i fork bazowy | [GitHub](https://github.com/xxXigmatXxx) · [Archiwum apki](https://github.com/xxXigmatXxx/purevideo) |
-| <img src="https://avatars.githubusercontent.com/u/53313289?v=4" width="40" style="border-radius:50%" /> **majusss** | **Oryginalny twórca PureVideo** | [GitHub](https://github.com/majusss/purevideo) |
+| <img src="https://avatars.githubusercontent.com/u/355560735?v=4" width="40" style="border-radius:50%" /> **neronreal** | **Twórca PureVideo - Continued** — Utrzymanie projektu, poprawki odtwarzania Byse/CDA/Vidneo, integracja Bajeczki24 i dalszy rozwój. | [Codefloe](https://codefloe.com/neronreal) · [PureVideo-Continued](https://github.com/neronreal/PureVideo-Continued) |
+| <img src="https://avatars.githubusercontent.com/u/206862426?v=4" width="40" style="border-radius:50%" /> **xxXigmatXxx** | **Twórca forka bazowego (obecnie aktualizuje tylko stronę WWW)** — Interfejs pod telefon i Android TV, natywne resolvery w Darcie, Źródła dodatkowe, mechanizm OTA. | [GitHub](https://github.com/xxXigmatXxx) · [Archiwum apki](https://github.com/xxXigmatXxx/purevideo) |
+| <img src="https://avatars.githubusercontent.com/u/53313289?v=4" width="40" style="border-radius:50%" /> **majusss** | **Twórca PureVideo** — Architektura bazowa aplikacji, wbudowany odtwarzacz, obsługa kont serwisów wideo, historia oglądania. | [GitHub](https://github.com/majusss/purevideo) |
 
 ---
 
